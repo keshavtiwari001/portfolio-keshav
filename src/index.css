@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+  The rules below are intentionally kept OUTSIDE Tailwind's utility system.
+  Each one relies on a CSS feature Tailwind has no utility for:
+
+  1. ::-webkit-scrollbar*  -> pseudo-elements for scrollbar styling have no
+     Tailwind utility equivalent (JIT can't generate ::-webkit-scrollbar rules).
+  2. html { scroll-behavior: smooth } -> no default Tailwind utility, but small
+     enough that a single global rule is clearer than repeating a class.
+  3. body counter-reset -> CSS counters are not represented in Tailwind's
+     utility set; the nav numbering ("01.", "02.", ...) is instead computed
+     in the Navbar component with array indices, so no counter CSS is needed
+     in the React version at all.
+*/
+
+html {
+  scroll-behavior: smooth;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: theme('colors.bg');
+}
+
+::-webkit-scrollbar-thumb {
+  background: theme('colors.surface');
+  border-left: 2px solid theme('colors.neon.cyan');
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: theme('colors.neon.cyan');
+}
+
+a {
+  transition: all 0.3s ease;
+}
