@@ -20,7 +20,7 @@ export const skillCategories: SkillCategory[] = [
     id: 'backend',
     title: 'Backend',
     accent: 'cyan',
-    tags: ['Node.js', 'Express.js', 'REST APIs', 'Authentication', 'Microservices'],
+    tags: ['Node.js', 'Express.js', 'REST APIs', 'Authentication'  ],
   },
   {
     id: 'database',
@@ -32,6 +32,6 @@ export const skillCategories: SkillCategory[] = [
     id: 'tools',
     title: 'Tools',
     accent: 'main',
-    tags: ['Git & GitHub', 'VS Code', 'Postman', 'Vercel', 'Docker'],
+    tags: ['Git & GitHub', 'VS Code', 'Postman', 'Vercel'],
   },
 ];
