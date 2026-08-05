@@ -4,11 +4,7 @@ interface TimelineItemProps {
   item: ExperienceItem;
 }
 
-// Static class maps (see Button.tsx for why these aren't built with
-// template-literal interpolation): the original CSS picked a marker color
-// per position using :nth-child; here it's driven directly by each item's
-// `accent` field instead, which is more explicit and doesn't break if items
-// are reordered or filtered.
+
 const MARKER_STYLES = {
   purple: 'border-neon-purple shadow-[0_0_10px_theme(colors.neon.purple)] group-hover:bg-neon-purple',
   cyan: 'border-neon-cyan shadow-[0_0_10px_theme(colors.neon.cyan)] group-hover:bg-neon-cyan',
